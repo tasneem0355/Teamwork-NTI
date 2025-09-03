@@ -1,0 +1,247 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+    --color-primary: #4FC3F7;/* Blue */
+    --color-secondary: #FBC02D; /* Yellow */
+    --color-accent: #FF7043; /* Orange */
+    --color-pink: #F48FB1;/* Pink */
+    --color-dark: #212121;/* Dark Text */
+    --color-bg: white;  /* Light Background */
+}
+body{
+ height: 100%;
+ display: flex;
+ flex-direction: column;
+}
+/* //// */
+
+
+
+/* //////////////// */
+/* السيرش */
+.search-box {
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  transition: 1s ease;
+}
+.search-box:focus,
+.search-box:hover {
+  box-shadow: 0 0 6px var(--color-primary);
+  outline: none;
+}
+ /* الأيقونات */
+ .icon-link {
+font-size: 1.5rem;
+color: var(--color-dark);
+transition: all 0.3s ease;
+ }
+
+ .icon-link :hover{
+font-size: 1.5rem;
+color: var(--color-primary) !important;
+transition: all 0.3s ease;
+transform: scale(1.1);
+ }
+
+ /* الناف بار */
+ .navbar {
+background-color: var(--color-bg) !important;
+/* position: fixed; */
+ }
+ .navbar .nav-link {
+color: var(--color-dark);
+font-size: 18px;
+transition: color 0.3s ease;
+ }
+ .navbar .nav-link:hover,
+ .navbar .nav-link:focus {
+color: var(--color-primary);
+ }
+
+
+
+@media (min-width: 768px) {
+  .search-box:hover,
+  .search-box:focus {
+    transform: scale(1.1);
+    box-shadow: 0 0 6px var(--color-primary);
+    transition: 1s ease;
+    outline: none;
+  }
+}
+/*  */
+
+.section9 h2{
+  color: var(--color-primary);
+}
+.section9 button.btn{
+    border: none;
+    background: var(--color-secondary);
+    color: white;
+    transition: ease 0.5s;
+}
+/* */
+.footer1{
+  box-shadow: 0 0 5px var(--color-primary);
+}
+.footer1 i{
+  color: var(--color-secondary);
+}
+.footer1 .footer-column1 i{
+  color: var(--color-primary);
+  transition: 0.3s;
+}
+.footer1 .footer-column1 i:hover{
+  transform: scale(1.1);
+  color: var(--color-secondary);
+}
+.footer2{
+  background-color: var(--color-primary);
+}
+.footer2 a{
+  color: var(--color-secondary) !important;
+}
+
+/*  */
+@media (max-width: 767px) {
+
+
+  .header .box-shop span
+ {
+    font-size: 12px;
+  }
+}
+@media(max-width:767px){
+
+.header .box-shop {
+  padding: 15px 25px 150px 0px;
+}
+}
+.header .header-ul-list .sec-look-user {
+  display: none;
+  margin: auto;
+}
+.header .box-shop
+ {
+  text-align: center;
+  padding: 18px;
+}
+
+.header .box-shop i {
+  font-size: 23px;
+  cursor: pointer;
+}
+.header .box-shop span
+{
+  color: white;
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+}
+.box-shop-edit {
+  position: relative;
+}
+.box-shop-edit span:last-of-type {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  top: 10px;
+  right: 5px;
+  font-size: 12px;
+  background-color: #bd1d1d;
+  border-radius: 50%;
+  display: none;
+}
+.cart-drow {
+  /* display: none; */
+  padding: 20px;
+  width: 300px;
+  position: absolute;
+  background-color: var(--main-color);
+  top: 82px;
+  z-index: 1000;
+  border-bottom: 2px solid var(--main-color-sec);
+}
+.cart-drow .cart-drow-copy {
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 767px) {
+  .cart-drow {
+    width: 350px;
+    right: -228px;
+  }
+}
+.cart-drow .item {
+  display: flex;
+  justify-content: space-between;
+}
+.cart-drow .item .icon h5 {
+  display: inline-block;
+  font-size: 15px;
+  margin-right: 10px;
+}
+
+.cart-drow .item .icon i:first-of-type {
+  margin-right: 10px;
+  font-size: 16px;
+  color: rgb(6, 163, 6);
+}
+
+.cart-drow .item .icon i:last-of-type {
+  font-size: 16px;
+  color: var(--main-color-sec);
+}
+.cart-drow a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+.cart-drow a:hover {
+  color: #1179db;
+}
+
+/*  */
+header .num {
+  position: absolute;
+  color: white !important;
+  background-color: var(--color-secondary) !important;
+  height: 11px;
+  width: 11px;
+  border-radius: 50%;
+  background-color: white;
+  font-size: 10px;
+  top: 12%;
+  right: 11%;
+  text-align: center;
+  line-height: 11px;
+  /* display: none; */
+}
+@media (max-width: 576px) {
+  header .num {
+    top: 31px;
+    right: 85px;
+  }
+}
+
+@media (min-width: 768px) {
+
+
+  header .num {
+    top: 31px;
+    right: 104px;
+
+  }
+}
+
+@media (min-width: 992px) {
+
+  header .num {
+    top: 31px;
+    right: 140px;
+  }
+}
